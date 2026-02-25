@@ -1,0 +1,30 @@
+{
+  "name": "gerador-convite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "teste": "node src/teste.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henrique2003/gerador-convite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/henrique2003/gerador-convite/issues"
+  },
+  "homepage": "https://github.com/henrique2003/gerador-convite#readme",
+  "dependencies": {
+    "canvas": "^3.2.1",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^3.11.174"
+  }
+}
